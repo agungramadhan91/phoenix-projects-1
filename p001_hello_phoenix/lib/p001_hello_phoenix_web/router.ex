@@ -17,7 +17,7 @@ defmodule P001HelloPhoenixWeb.Router do
   scope "/", P001HelloPhoenixWeb do
     pipe_through :browser
 
-    get "/", PageController, :home
+    get "/", HelloController, :index
   end
 
   # Other scopes may use custom stacks.
