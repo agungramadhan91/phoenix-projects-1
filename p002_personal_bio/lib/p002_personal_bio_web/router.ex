@@ -17,7 +17,7 @@ defmodule P002PersonalBioWeb.Router do
   scope "/", P002PersonalBioWeb do
     pipe_through :browser
 
-    get "/", PageController, :home
+    get "/", BioController, :index
   end
 
   # Other scopes may use custom stacks.
